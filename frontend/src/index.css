@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+}
+
+.theme-dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.theme-dark .bg-\[\#0b1224\] {
+  background-color: #0a0a0a !important;
+  border-color: #262626 !important;
+}
+
+.theme-dark .bg-slate-900,
+.theme-dark .bg-slate-900\/80,
+.theme-dark .bg-slate-900\/90 {
+  background-color: #121212 !important;
+  border-color: #262626 !important;
+}
+
+.theme-dark aside,
+.theme-dark header {
+  background-color: #050505 !important;
+  border-color: #262626 !important;
+}
+
+.theme-light {
+  background-color: #f8fafc;
+  color: #000000;
+}
+
+/* Sharp, high-contrast black text for Light Mode across all pages */
+.theme-light .bg-\[\#0b1224\] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: none !important;
+}
+
+.theme-light .bg-slate-900,
+.theme-light .bg-slate-900\/80,
+.theme-light .bg-slate-900\/90 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+.theme-light .text-white,
+.theme-light .text-slate-100,
+.theme-light .text-slate-200,
+.theme-light .text-slate-300,
+.theme-light .text-slate-400,
+.theme-light .text-cyan-300,
+.theme-light .text-cyan-400,
+.theme-light .text-emerald-300,
+.theme-light .text-emerald-400,
+.theme-light .text-amber-300,
+.theme-light .text-amber-400,
+.theme-light .text-rose-300,
+.theme-light .text-rose-400,
+.theme-light .text-indigo-300,
+.theme-light .text-indigo-400,
+.theme-light .text-purple-300,
+.theme-light .text-orange-300 {
+  color: #000000 !important;
+  font-weight: 600;
+}
+
+.theme-light h1,
+.theme-light h2,
+.theme-light h3 {
+  color: #000000 !important;
+  font-weight: 800 !important;
+}
+
+.theme-light .border-slate-800,
+.theme-light .border-slate-800\/80,
+.theme-light .border-slate-800\/60,
+.theme-light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+.theme-light select,
+.theme-light input {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #94a3b8 !important;
+}
+
+.leaflet-container {
+  background: #0a1628;
+  border-radius: 2px;
+}
